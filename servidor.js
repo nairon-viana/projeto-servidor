@@ -92,7 +92,7 @@ function processarLogin(requisicao, resposta) {
             const estudante = autenticar(matricula, senha);
             resposta.setHeader("Cache-Control", "no-store");
             if (estudante === null) {
-                console.log("Acesso negado!");
+                console.log("Acesso negado");
                 enviarArquivo(resposta, "paginas/erro.html",
                     "text/html; charset=utf-8", 401);
             } else {
